@@ -39,7 +39,7 @@ labellings produced by nauty to change from previous versions of GRAPE.
 2. Made function ``GeneralizedOrbitalGraphs`` more flexible, and updated
 the documentation.
 
-3. Renamed function ``OrbitalGraphColadjMats`` by
+3. Renamed function ``OrbitalGraphColadjMats`` to
 ``OrbitalDigraphColadjMats``, but the old name still works.
 Also, improved the documentation for this function.
 
